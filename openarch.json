@@ -1,19 +1,19 @@
 {
-    "version": "0.13.0",
+    "version": "0.13.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AlfrescoLabs/openarch-cli/releases/download/v0.13.0/openarch_0.13.0_windows_amd64.zip",
+            "url": "https://github.com/AlfrescoLabs/openarch-cli/releases/download/v0.13.1/openarch_0.13.1_windows_amd64.zip",
             "bin": [
                 "openarch.exe"
             ],
-            "hash": "a4220a51ef4532302045439290c91cadf2298637ad76bfb6dd87e4e441585b8e"
+            "hash": "0d784a79ee9fdcf6441a797d280adc123268e3e0b54706e167d70332c98339c5"
         },
         "arm64": {
-            "url": "https://github.com/AlfrescoLabs/openarch-cli/releases/download/v0.13.0/openarch_0.13.0_windows_arm64.zip",
+            "url": "https://github.com/AlfrescoLabs/openarch-cli/releases/download/v0.13.1/openarch_0.13.1_windows_arm64.zip",
             "bin": [
                 "openarch.exe"
             ],
-            "hash": "802ed04181c79756f7d4ed7e206b72593c0429f1e0ee472b4ea66455abb15541"
+            "hash": "22334636c9b8d3ebe41b44b8e14ec50548d2acab5a6453bebcf292476dc05cf1"
         }
     },
     "homepage": "https://github.com/AlfrescoLabs/openarch-cli",
