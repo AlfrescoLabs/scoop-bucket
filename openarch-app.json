@@ -1,19 +1,19 @@
 {
-    "version": "0.7.11",
+    "version": "0.8.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AlfrescoLabs/openarch-app/releases/download/v0.7.11/openarch-app_0.7.11_windows_amd64.zip",
+            "url": "https://github.com/AlfrescoLabs/openarch-app/releases/download/v0.8.0/openarch-app_0.8.0_windows_amd64.zip",
             "bin": [
                 "openarch-app.exe"
             ],
-            "hash": "61e620a54feef9c26cc6da972374728e6287a6acbc4503c58a2fa1f8c97ccb43"
+            "hash": "58b3a87f97dedad18d2cb819998616b08cbdd92a43517159337d71721f5f0fc5"
         },
         "arm64": {
-            "url": "https://github.com/AlfrescoLabs/openarch-app/releases/download/v0.7.11/openarch-app_0.7.11_windows_arm64.zip",
+            "url": "https://github.com/AlfrescoLabs/openarch-app/releases/download/v0.8.0/openarch-app_0.8.0_windows_arm64.zip",
             "bin": [
                 "openarch-app.exe"
             ],
-            "hash": "7d68ea9b3a6949b9f16d87e91d06420c6ba2b6d1d53cc08b5e68973cc3e0e2c6"
+            "hash": "def6823cec10ebfcef4229e5d72052f8e351d06c89acab8e2711f8bdbb01d726"
         }
     },
     "homepage": "https://github.com/AlfrescoLabs/openarch-app",
